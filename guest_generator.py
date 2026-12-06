@@ -61,8 +61,8 @@ class Config:
     }
 
     BRAND = "BR"
-    PASSWORD_PREFIX = "REX"
-    NICK_PREFIX = "REX"
+    PASSWORD_PREFIX = "RANA"
+    NICK_PREFIX = "RANA"
 
 
 # Regional IP pools for authentic MajorLogin registration
